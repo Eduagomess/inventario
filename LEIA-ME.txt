@@ -1,0 +1,22 @@
+ACT Inventario Mobile - Site Instalavel (PWA)
+
+Copie TODOS os arquivos desta pasta para o repositorio do GitHub Pages
+que publica https://eduagomess.github.io/inventario/.
+
+Arquivos: index.html, manifest.webmanifest, sw.js, icons/ (4 imagens).
+Nao envie estes arquivos para a pasta do Portal Logistico Desktop.
+
+Instalacao:
+- Android / Chrome: acesse o site, toque em "Instalar como aplicativo".
+- iPhone / Safari: Compartilhar > Adicionar a Tela de Inicio.
+- Abra o aplicativo pelo icone instalado.
+
+O fluxo de contagem do WMS permanece por QR. A sessao eh salva no
+localStorage deste aparelho; limpar dados do app apaga a sessao.
+O app nao sincroniza com servidor: a devolucao segue via QR no PC.
+Para uso offline, abra uma vez conectado para instalar/cachear recursos.
+A leitura QR pelo fallback jsQR depende de a biblioteca ter sido
+cacheada online; caso indisponivel, reabra com internet.
+
+A antiga opcao Ler por foto foi removida da HOME; ela continua disponivel
+apenas no scanner como fallback, quando a camera do aparelho falhar.

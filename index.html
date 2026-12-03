@@ -516,6 +516,116 @@
       #screenHome .home-session-card .primary-action { font-size:14px; }
     }
     @media (display-mode:standalone) { #screenHome .home-install { display:none !important; } }
+
+    /* ACT Mobile v5 — Contagem que ocupa a altura util, sem ocultar as acoes.
+       A rolagem permanece liberada para aparelhos menores e teclado aberto. */
+    #screenCount .nav {
+      min-height: 61px;
+      padding: 8px 13px 7px;
+      gap: 6px;
+    }
+    #screenCount .nav .brandmark { gap: 9px; }
+    #screenCount .icon-btn { width: 37px; height: 37px; flex-shrink:0; }
+    #screenCount .brand-title { font-size: 14px; }
+    #screenCount .brand-sub { font-size: 9px; }
+    #screenCount .session-chip { padding: 6px 8px; font-size: 10px; }
+    #screenCount .count-nav-right { gap: 7px; }
+    #screenCount .header-local { min-width: 91px; max-width: 37vw; padding: 6px 10px 7px; border-radius: 15px; }
+    #screenCount .header-local b { margin-top: 3px; font-size: 18px; }
+    #screenCount .header-local span { font-size: 8px; }
+    #screenCount .scroll { padding: 5px 13px 4px; overflow-y: auto; display:flex; flex-direction:column; justify-content:space-evenly; }
+    #screenCount .scroll > * { flex-shrink:0; }
+    #screenCount .count-top-card { padding: 9px 12px; margin-bottom: 8px; border-radius: 17px; }
+    #screenCount .count-top-line { min-height: 15px; }
+    #screenCount .count-counter { font-size: 11px; }
+    #screenCount .count-top-card .progress-track { height: 5px; margin-top: 6px !important; }
+    #screenCount .count-search-shortcut { align-items: stretch; margin-bottom: 8px; gap:7px; }
+    #screenCount .count-search-input, #screenCount .count-manual-button { height: 44px; min-height: 44px; border-radius: 14px; }
+    #screenCount .count-search-input { padding-left: 35px; padding-right: 8px; font-size: 16px; }
+    #screenCount .count-search-icon { left: 12px; top: 12px; }
+    #screenCount .count-manual-button { padding:0 10px; }
+    #screenCount .count-search-results { top: 49px; }
+    #screenCount .position-card { padding: 12px 14px 13px; border-radius: 20px; }
+    #screenCount .code-block .field-label { font-size: 8px; }
+    #screenCount .code-compact { margin-top: 3px; font-size: 14px; }
+    #screenCount .product-name { font-size: 15px; line-height: 1.18; margin-top: 7px; -webkit-line-clamp: 2; }
+    #screenCount .family { margin-top: 5px; font-size: 9.5px; }
+    #screenCount .position-edit-wrap { margin-top: 10px; }
+    #screenCount .position-meta-row { display:flex; justify-content:space-between; gap:10px; align-items:center; margin-bottom: 5px; min-width:0; }
+    #screenCount .position-meta-row .field-label { flex:0 0 auto; font-size: 9px; }
+    #screenCount .position-source-compact {
+      min-width:0; flex:1; overflow:hidden; white-space:nowrap; text-overflow:ellipsis;
+      color:#9caac0; font-size:9px; font-weight:750; text-align:right;
+    }
+    #screenCount .position-edit-input { height:44px; border-radius:14px; padding:0 12px; font-size:16px; }
+    #screenCount .qty-card { margin-top: 8px !important; padding: 11px 14px 12px; border-radius:20px; }
+    #screenCount .qty-card > .field-label { font-size:9px; }
+    #screenCount .qty-wrap { margin-top: 6px; }
+    #screenCount .qty-input { height:67px; border-radius:16px; font-size:36px; }
+    #screenCount .count-actions { gap:8px; margin-top:8px; }
+    #screenCount .count-actions button { min-height:45px; padding:10px 9px; border-radius:14px; font-size:12px; }
+    #screenCount .utility-row { gap:7px; margin-top:7px; }
+    #screenCount .utility-row button { min-height:44px; padding:6px 3px; border-radius:13px; font-size:10px; }
+    #screenCount .bottom-dock { padding:5px 13px calc(7px + env(safe-area-inset-bottom)); }
+    #screenCount .bottom-dock .secondary-action { min-height:45px; padding:9px 12px; border-radius:14px; font-size:12px; }
+    @media (max-height: 730px) {
+      #screenCount .nav { min-height:56px; padding-top:6px; padding-bottom:5px; }
+      #screenCount .icon-btn { height:35px; width:35px; }
+      #screenCount .header-local { padding-top:5px; padding-bottom:5px; }
+      #screenCount .scroll { padding-top:4px; padding-bottom:2px; }
+      #screenCount .count-top-card { padding:7px 11px; margin-bottom:6px; }
+      #screenCount .count-search-shortcut { margin-bottom:6px; }
+      #screenCount .count-search-input, #screenCount .count-manual-button { height:42px; min-height:42px; }
+      #screenCount .count-search-icon { top:11px; }
+      #screenCount .position-card { padding:10px 12px 11px; }
+      #screenCount .product-name { margin-top:5px; font-size:14px; }
+      #screenCount .family { margin-top:4px; }
+      #screenCount .position-edit-wrap { margin-top:7px; }
+      #screenCount .position-edit-input { height:42px; }
+      #screenCount .qty-card { margin-top:6px !important; padding:9px 12px 10px; }
+      #screenCount .qty-wrap { margin-top:4px; }
+      #screenCount .qty-input { height:60px; font-size:34px; }
+      #screenCount .count-actions { margin-top:6px; }
+      #screenCount .utility-row { margin-top:6px; }
+      #screenCount .bottom-dock { padding-top:4px; padding-bottom:calc(6px + env(safe-area-inset-bottom)); }
+    }
+    @media (max-width: 360px) {
+      #screenCount .nav { padding-inline:10px; }
+      #screenCount .scroll, #screenCount .bottom-dock { padding-left:10px; padding-right:10px; }
+      #screenCount .brand-title { font-size:13px; }
+      #screenCount .brand-sub { font-size:8px; }
+      #screenCount .session-chip { font-size:9px; padding:5px; }
+      #screenCount .header-local { min-width:75px; padding-inline:7px; }
+      #screenCount .header-local b { font-size:16px; }
+      #screenCount .count-manual-button { padding:0 7px; font-size:10px; }
+      #screenCount .position-source-compact { font-size:8px; }
+    }
+
+    /* iPhones e Androids altos: aproveitam a altura sem reduzir a area de toque. */
+    @media (min-width: 361px) and (min-height: 790px) {
+      #screenCount .nav { min-height:66px; padding-top:10px; padding-bottom:9px; }
+      #screenCount .header-local { min-width:96px; padding:8px 10px 9px; }
+      #screenCount .header-local b { font-size:20px; }
+      #screenCount .count-top-card { padding:12px 14px; margin-bottom:9px; }
+      #screenCount .count-search-shortcut { margin-bottom:9px; }
+      #screenCount .count-search-input, #screenCount .count-manual-button { height:49px; min-height:49px; }
+      #screenCount .count-search-icon { top:14px; }
+      #screenCount .position-card { padding:16px 16px 17px; }
+      #screenCount .code-compact { font-size:15px; }
+      #screenCount .product-name { font-size:17px; margin-top:9px; }
+      #screenCount .family { font-size:10.5px; margin-top:7px; }
+      #screenCount .position-edit-wrap { margin-top:14px; }
+      #screenCount .position-meta-row { margin-bottom:7px; }
+      #screenCount .position-edit-input { height:50px; font-size:17px; }
+      #screenCount .qty-card { margin-top:10px !important; padding:15px 16px 17px; }
+      #screenCount .qty-wrap { margin-top:9px; }
+      #screenCount .qty-input { height:85px; font-size:41px; }
+      #screenCount .count-actions { margin-top:10px; }
+      #screenCount .count-actions button { min-height:52px; font-size:13px; }
+      #screenCount .utility-row { margin-top:10px; }
+      #screenCount .utility-row button { min-height:49px; font-size:10.5px; }
+      #screenCount .bottom-dock .secondary-action { min-height:49px; }
+    }
   </style>
 </head>
 <body>
@@ -643,7 +753,7 @@
       <div class="count-search-shortcut">
         <div class="count-search-wrap">
           <span class="count-search-icon">⌕</span>
-          <input id="countSearch" class="count-search-input" type="search" autocomplete="off" placeholder="Pesquisar código, produto ou posição" oninput="searchCountItems(this.value)" onkeydown="handleCountSearchKey(event)" />
+          <input id="countSearch" class="count-search-input" type="search" autocomplete="off" placeholder="Buscar código ou nome" oninput="searchCountItems(this.value)" onkeydown="handleCountSearchKey(event)" />
           <div id="countSearchResults" class="count-search-results hidden"></div>
         </div>
         <button class="count-manual-button" type="button" onclick="openManualItemSheet()" aria-label="Incluir item manual">+ Item manual</button>
@@ -659,10 +769,8 @@
         <div id="countName" class="product-name">—</div>
         <div id="countFamily" class="family"></div>
         <div class="position-edit-wrap">
-          <div class="field-label">Posição</div>
-          <input id="countPositionInput" class="position-edit-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Ex: A010101" oninput="updateCurrentPosition(this.value)" />
-          <div class="position-edit-hint">Você pode manter a posição recebida do estoque ou informar uma nova posição manualmente.</div>
-          <div id="countPositionSource" class="family" style="margin-top:7px"></div>
+          <div class="position-meta-row"><span class="field-label">Posição</span><span id="countPositionSource" class="position-source-compact" aria-live="polite"></span></div>
+          <input id="countPositionInput" class="position-edit-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Posição do produto; pode ser alterada manualmente" placeholder="Ex: A010101" oninput="updateCurrentPosition(this.value)" />
         </div>
       </div>
 

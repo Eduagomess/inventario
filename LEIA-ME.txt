@@ -33,3 +33,10 @@ CONTAGEM / DADOS:
   ainda pendente: a nova instalacao pode usar armazenamento separado.
 - Paginas do PWA funcionam offline depois do primeiro acesso conectado;
   o leitor QR precisa de biblioteca jsQR armazenada ou suporte nativo.
+
+ATUALIZACAO DE LAYOUT (VERSAO 5):
+- Tela de contagem ajustada para usar a altura disponivel no celular.
+- Os botoes Anterior, Pular, Nao encontrado, OK/Proximo e Revisar ficam visiveis sem rolagem em tamanhos compativeis.
+- Em telas muito pequenas, com teclado aberto ou textos muito longos, a rolagem permanece como alternativa para nao cortar dados.
+- Para atualizar um PWA ja instalado, publique os arquivos e abra o site/app, feche e abra novamente.
+- NAO apague os dados do site e NAO desinstale o aplicativo com contagens pendentes.

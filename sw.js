@@ -1,5 +1,5 @@
 /* ACT Inventario Mobile: shell cache without touching inventory localStorage. */
-const CACHE = 'act-inventario-pwa-v4-20261203-icones-act';
+const CACHE = 'act-inventario-pwa-v5-20261203-contagem-compacta';
 const PREFIX = 'act-inventario-pwa-';
 const SHELL = ['./', './index.html', './manifest.json', './manifest.webmanifest', './favicon.ico', './apple-touch-icon.png', './icon.png', './icons/act-192.png', './icons/act-512.png', './icons/act-maskable-512.png', './icons/act-apple-180.png', './icons/act-32.png', './icons/act-48.png', './icons/act-96.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png'];
 const QR_LIBRARY = 'https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js';

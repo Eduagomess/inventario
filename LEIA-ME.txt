@@ -1,0 +1,42 @@
+ACT INVENTARIO MOBILE - PWA COM ICONE ACT
+
+PUBLICACAO NO GITHUB PAGES:
+1. Abra o repositorio que publica https://eduagomess.github.io/inventario/
+2. Extraia este ZIP. ENVIE O CONTEUDO da pasta extraida para a RAIZ do repositorio/ramo publicado:
+   - index.html
+   - manifest.json (principal) e manifest.webmanifest (compatibilidade)
+   - sw.js
+   - favicon.ico, icon.png, apple-touch-icon.png
+   - pasta icons/ COMPLETA, com seus arquivos .png
+   - .nojekyll (opcional)
+3. Nao publique o ZIP como um unico arquivo nem crie um nivel extra de pastas.
+4. Confira no celular se estes enderecos abrem sem erro:
+   https://eduagomess.github.io/inventario/manifest.json
+   https://eduagomess.github.io/inventario/icons/act-192.png
+   https://eduagomess.github.io/inventario/icons/act-apple-180.png
+
+REINSTALAR O ICONE:
+- Depois de publicar, REMOVA o atalho antigo que exibe a letra A.
+- Android: abra pelo Google Chrome diretamente (nao pelo WhatsApp),
+  menu de 3 pontos > Instalar aplicativo. Se somente 'Adicionar atalho' estiver
+  disponivel, confira os arquivos e tente recarregar o site.
+- iPhone: abra pelo Safari > Compartilhar > Adicionar a Tela de Inicio.
+  Se o atalho antigo mostrar A, remova-o e adicione novamente.
+- A troca de arquivo no GitHub nao altera automaticamente o icone de um
+  atalho ja salvo na tela inicial; a reinstalacao pode ser necessaria.
+
+CONTAGEM / DADOS:
+- Continua recebendo ACTM2 e gerando ACTR2 por QR.
+- As contagens existentes continuam no armazenamento local do navegador.
+- O WMS Desktop nao e modificado por estes arquivos.
+- Antes de remover um aplicativo antigo, finalize / devolva qualquer contagem
+  ainda pendente: a nova instalacao pode usar armazenamento separado.
+- Paginas do PWA funcionam offline depois do primeiro acesso conectado;
+  o leitor QR precisa de biblioteca jsQR armazenada ou suporte nativo.
+
+ATUALIZACAO DE LAYOUT (VERSAO 5):
+- Tela de contagem ajustada para usar a altura disponivel no celular.
+- Os botoes Anterior, Pular, Nao encontrado, OK/Proximo e Revisar ficam visiveis sem rolagem em tamanhos compativeis.
+- Em telas muito pequenas, com teclado aberto ou textos muito longos, a rolagem permanece como alternativa para nao cortar dados.
+- Para atualizar um PWA ja instalado, publique os arquivos e abra o site/app, feche e abra novamente.
+- NAO apague os dados do site e NAO desinstale o aplicativo com contagens pendentes.

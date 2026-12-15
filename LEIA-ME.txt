@@ -1,0 +1,25 @@
+ACT MOBILE — POSIÇÃO DE PRODUTO POR QR
+
+INSTALAÇÃO
+1. Publique todo o conteúdo deste pacote no repositório GitHub Pages /inventario/.
+2. Mantenha juntos index.html, sw.js, manifest.json, manifest.webmanifest, favicon e a pasta icons.
+3. Abra a URL HTTPS no Chrome (Android) ou Safari (iPhone). Em Ajustes, use Instalar aplicativo no celular.
+   Para atualizar a cópia local, use Ajustes > Limpar cache do aplicativo com internet. Os rascunhos são preservados.
+4. No Portal Desktop, atualize o index.html usando o pacote do Portal entregue junto.
+
+CADASTRO NO CELULAR
+1. Abra Posição de Produto.
+2. Digite o nome do produto, o código de barras ou os dois. O app não escaneia código de barras nesta tela.
+3. Informe a posição encontrada. Posição e pelo menos um identificador são obrigatórios.
+4. Adicione todos os itens; você pode editar ou remover registros antes de enviar.
+5. Toque em Gerar QR de retorno e mostre os códigos para a câmera do Portal. Os QR Codes se repetem até a coleta ser encerrada.
+
+RECEBIMENTO NO PORTAL
+1. Abra Produtos > Posições Manuais > Importar por QR Code.
+2. Receba todos os QR Codes sequenciais até o Portal confirmar a integridade.
+3. Código de barras procura o produto pelo valor exato. Quando o registro contém só o nome, o Portal usa a busca da Consulta de Produto e relaciona os códigos da mesma família.
+4. Se o nome apontar para famílias diferentes, os códigos candidatos aparecem para conferência e aquela linha não é salva automaticamente.
+5. Para gravar posição manual, informe um ou mais armazéns, por exemplo 30 ou 30, 61, e escolha Salvar posição manual. Cada armazém precisa estar habilitado para posição manual nas regras do Portal.
+6. Se também precisar registrar no TOTVS, gere e imprima a folha. A recepção do QR não grava a posição manual nem altera o TOTVS sem uma ação explícita.
+
+O rascunho de posições fica guardado no aparelho até você encerrar a coleta após confirmar o recebimento no Portal.
